@@ -212,7 +212,7 @@ Step-by-step breakdown:
 3. Third step
 
 
-### ✅ Summary
+### ✥ Summary
 
 **Key Takeaway**: One sentence wrap-up.
 
@@ -755,4 +755,4 @@ NOTE ON GUEST MODE
             except Exception as e:
                 print(f"[DEBUG] Failed to generate title: {e}")
         
-        return response_data
+        return response_data    
