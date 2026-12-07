@@ -75,9 +75,8 @@ Frontend: http://localhost:5173 · API docs: http://localhost:8000/docs
 | GET | `/users/{id}/stats` | XP, level, streak |
 | POST | `/users/{id}/settings/model` | Pick the model provider |
 
-## How it was built
+## Next steps
 
-I wrote the first version by hand for a class, then used AI (Claude) heavily
-to add features before the deadline. Known gaps: no automated tests, no auth
-(users are picked by id), and the database password in `docker-compose.yml`
-is a local-dev default.
+- Tests for the agent loop and memory search
+- Auth (users are currently picked by id)
+- An HNSW index on `memories.embedding` once memory counts grow
